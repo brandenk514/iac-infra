@@ -181,6 +181,8 @@ CATEGORIES_CLEAN=()
 CAT_SEEN=""
 add_category() {
     local base="${1}"
+    # "." or ".." would resolve to the downloads root itself — never a category.
+    case "${base}" in .|..) return 0 ;; esac
     # The incomplete dir holds in-progress downloads — deleting from it would
     # corrupt active Transmission torrents, so it is never cleaned.
     if [[ "$(basename "${INCOMPLETE_DIR}")" == "${base}" ]]; then return 0; fi
@@ -208,6 +210,13 @@ for cat in "${CATEGORIES_CLEAN[@]}"; do
     find "${DOWNLOADS_DIR}/${cat}" -mindepth 1 -type d -empty -delete
     TOTAL_FILES=$(( TOTAL_FILES + n ))
     log "  ${cat}: deleted ${n} file(s) older than ${MIN_AGE_HOURS}h"
+done
+
+# Safety net: the category dirs themselves must survive cleanup (the find
+# commands above use -mindepth 1 so they never match the starting dir, but
+# verify anyway — a missing category dir means something went very wrong).
+for cat in "${CATEGORIES_CLEAN[@]}"; do
+    [[ -d "${DOWNLOADS_DIR}/${cat}" ]] || die "Category dir ${DOWNLOADS_DIR}/${cat} is missing after cleanup — investigate immediately"
 done
 
 # Old files sitting directly in the downloads root are left untouched (they
