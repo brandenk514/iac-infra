@@ -50,7 +50,7 @@ resource "docker_container" "lubelogger" {
 # Archive Team Warrior
 # ---------------------------------------------------------------------------
 resource "docker_image" "archiveteam_warrior" {
-  name = "atdr.meo.ws/archiveteam/warrior-dockerfile:latest@sha256:23a6ae67c436ccfe56ebfd787f4c54c8278cc5ba6dcb64fba6cea51acdc3082d"
+  name = "atdr.meo.ws/archiveteam/warrior-dockerfile:latest@sha256:03033c06c051e9705e841375d3817ba1433f081db549f231115dda6a188f0c2c"
 }
 
 resource "docker_container" "archiveteam_warrior" {
