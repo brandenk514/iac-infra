@@ -47,7 +47,7 @@ resource "docker_container" "prowlarr" {
 # Sonarr – TV Series
 # ---------------------------------------------------------------------------
 resource "docker_image" "sonarr" {
-  name = "linuxserver/sonarr:4.0.20.3014-ls325"
+  name = "linuxserver/sonarr:5.14"
 }
 
 resource "docker_container" "sonarr" {
@@ -159,7 +159,7 @@ resource "docker_container" "radarr" {
 # Lidarr – Music
 # ---------------------------------------------------------------------------
 resource "docker_image" "lidarr" {
-  name = "linuxserver/lidarr:3.1.6.5079-ls46"
+  name = "linuxserver/lidarr:8.1.2135"
 }
 
 resource "docker_container" "lidarr" {
