@@ -2,7 +2,7 @@
 # Traefik – Reverse Proxy
 # ---------------------------------------------------------------------------
 resource "docker_image" "traefik" {
-  name = "docker.io/library/traefik:v3.8.1"
+  name = "docker.io/library/traefik:v3.8.2"
 }
 
 resource "docker_container" "traefik" {

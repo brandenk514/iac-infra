@@ -159,7 +159,7 @@ resource "docker_container" "radarr" {
 # Lidarr – Music
 # ---------------------------------------------------------------------------
 resource "docker_image" "lidarr" {
-  name = "linuxserver/lidarr:3.1.6.5079-ls46"
+  name = "linuxserver/lidarr:8.1.2135"
 }
 
 resource "docker_container" "lidarr" {
