@@ -2,7 +2,7 @@
 # Tdarr Server + Internal Node – Transcode Automation
 # ---------------------------------------------------------------------------
 resource "docker_image" "tdarr" {
-  name = "ghcr.io/haveagitgat/tdarr:3.12.00"
+  name = "ghcr.io/haveagitgat/tdarr:3.13.00"
 }
 
 resource "docker_container" "tdarr" {
