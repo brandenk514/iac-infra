@@ -30,6 +30,11 @@ resource "docker_container" "immich_server" {
     read_only      = true
   }
 
+  volumes {
+    host_path      = "${var.docker_mnt}/immich-repo/cache"
+    container_path = "/cache"
+  }
+
   env = [
     "DB_PASSWORD=${var.db_password}",
     "DB_USERNAME=${var.db_username}",
@@ -127,7 +132,7 @@ resource "docker_container" "immich_redis" {
 # PostgreSQL (VectorChord + pgvecto-rs) – Database for Immich
 # ---------------------------------------------------------------------------
 resource "docker_image" "immich_postgres" {
-  name = "ghcr.io/immich-app/postgres:14-vectorchord0.4.3-pgvectors0.2.0@sha256:bcf63357191b76a916ae5eb93464d65c07511da41e3bf7a8416db519b40b1c23"
+  name = "ghcr.io/immich-app/postgres:19-vectorchord1.5.0-upgrade"
 }
 
 resource "docker_container" "immich_postgres" {
