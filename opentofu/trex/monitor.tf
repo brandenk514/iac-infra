@@ -64,7 +64,7 @@ resource "docker_container" "beszel_agent" {
 # Dozzle – Container Log Viewer
 # ---------------------------------------------------------------------------
 resource "docker_image" "dozzle" {
-  name = "amir20/dozzle:v11.6.3"
+  name = "amir20/dozzle:v11.6.4"
 }
 
 resource "docker_container" "dozzle" {
