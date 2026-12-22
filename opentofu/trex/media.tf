@@ -2,7 +2,7 @@
 # Prowlarr – Indexer Manager
 # ---------------------------------------------------------------------------
 resource "docker_image" "prowlarr" {
-  name = "linuxserver/prowlarr:3.1.0.5799-ls170"
+  name = "linuxserver/prowlarr:3.2.1.5871-ls174"
 }
 
 resource "docker_container" "prowlarr" {
