@@ -107,7 +107,7 @@ resource "docker_container" "sonarr" {
 # Radarr – Movies
 # ---------------------------------------------------------------------------
 resource "docker_image" "radarr" {
-  name = "linuxserver/radarr:7.0.3.10918-ls328"
+  name = "linuxserver/radarr:7.1.2.11103-ls332"
 }
 
 resource "docker_container" "radarr" {
