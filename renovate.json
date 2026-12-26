@@ -22,9 +22,9 @@
       ]
     },
     {
-      "description": "linuxserver/lidarr:8.1.2135 is an abandoned 2021 Docker Hub tag that is actually Lidarr v0.8.1.2135. The regex versioning above ranks it above 3.1.6.x, so Renovate proposed it as a major update in #244, merged in the 2026-12-13 combined batch — the TREX host then ran v0.8.1 against the current lidarr.db for days, failing to parse modern rows (DownloadDecisionMaker DataException). Exclude the phantom tag so only real stable releases are tracked.",
-      "matchPackageNames": ["linuxserver/lidarr"],
-      "allowedVersions": "!/^8\\.1\\.2135$/"
+      "description": "linuxserver/sonarr:5.14 is an abandoned 2021 Docker Hub tag that is actually Sonarr v2.0.0.5344. The regex versioning above ranks it above 4.0.20.x, so Renovate proposed it in d502df9 — which booted Sonarr v2 against the empty legacy nzbdrone.db and locked everyone out on 2026-12-13. Exclude the phantom tag so only real stable releases are tracked.",
+      "matchPackageNames": ["linuxserver/sonarr"],
+      "allowedVersions": "!/^5\\.14$/"
     }
   ]
 }
