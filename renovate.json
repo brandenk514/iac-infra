@@ -20,6 +20,11 @@
         "/^linuxserver//",
         "/^lscr\\.io/linuxserver//"
       ]
+    },
+    {
+      "description": "linuxserver/sonarr:5.14 is an abandoned 2021 Docker Hub tag that is actually Sonarr v2.0.0.5344. The regex versioning above ranks it above 4.0.20.x, so Renovate proposed it in d502df9 — which booted Sonarr v2 against the empty legacy nzbdrone.db and locked everyone out on 2026-12-13. Exclude the phantom tag so only real stable releases are tracked.",
+      "matchPackageNames": ["linuxserver/sonarr"],
+      "allowedVersions": "!/^5\\.14$/"
     }
   ]
 }
