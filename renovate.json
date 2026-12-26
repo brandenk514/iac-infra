@@ -20,6 +20,11 @@
         "/^linuxserver//",
         "/^lscr\\.io/linuxserver//"
       ]
+    },
+    {
+      "description": "linuxserver/lidarr:8.1.2135 is an abandoned 2021 Docker Hub tag that is actually Lidarr v0.8.1.2135. The regex versioning above ranks it above 3.1.6.x, so Renovate proposed it as a major update in #244, merged in the 2026-12-13 combined batch — the TREX host then ran v0.8.1 against the current lidarr.db for days, failing to parse modern rows (DownloadDecisionMaker DataException). Exclude the phantom tag so only real stable releases are tracked.",
+      "matchPackageNames": ["linuxserver/lidarr"],
+      "allowedVersions": "!/^8\\.1\\.2135$/"
     }
   ]
 }
