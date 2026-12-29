@@ -16,7 +16,7 @@ resource "docker_volume" "tovpn_repo_nfs" {
 # Transmission – Torrent Client (via OpenVPN)
 # ---------------------------------------------------------------------------
 resource "docker_image" "transmission" {
-  name = "haugene/transmission-openvpn:5.5.2"
+  name = "haugene/transmission-openvpn:5.5.3"
 }
 
 resource "docker_container" "transmission" {
