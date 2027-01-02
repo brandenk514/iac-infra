@@ -447,7 +447,7 @@ resource "docker_container" "lazylibrarian" {
 # Houndarr – Media Tracker
 # ---------------------------------------------------------------------------
 resource "docker_image" "houndarr" {
-  name = "ghcr.io/av1155/houndarr:v1.14.0"
+  name = "ghcr.io/av1155/houndarr:v1.15.0"
 }
 
 resource "docker_container" "houndarr" {
